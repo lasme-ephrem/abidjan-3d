@@ -1,8 +1,8 @@
 @echo off
-rem Abidjan 3D : demarre le petit serveur local, attend qu'il reponde, puis ouvre le navigateur.
+rem Abidjan 3D - Edition Ultime : demarre le serveur local, attend qu'il reponde, puis ouvre le navigateur.
 setlocal
 cd /d "%~dp0"
-set "PORT=8052"
+set "PORT=8053"
 set "URL=http://localhost:%PORT%/"
 set "TEST=powershell -NoProfile -ExecutionPolicy Bypass -Command"
 
@@ -21,8 +21,8 @@ if errorlevel 1 (
   exit /b 1
 )
 
-echo Demarrage d'Abidjan 3D...
-start "Abidjan 3D - serveur (fermer cette fenetre pour arreter)" /min python -m http.server %PORT% --bind 127.0.0.1
+echo Demarrage d'Abidjan 3D - Edition Ultime...
+start "Abidjan 3D - Edition Ultime - serveur (fermer cette fenetre pour arreter)" /min python -m http.server %PORT% --bind 127.0.0.1
 
 rem Attend que le serveur reponde (15 secondes au plus) avant d'ouvrir le navigateur.
 %TEST% "for ($i = 0; $i -lt 75; $i++) { try { $c = New-Object Net.Sockets.TcpClient; $c.Connect('127.0.0.1', %PORT%); $c.Close(); exit 0 } catch { Start-Sleep -Milliseconds 200 } }; exit 1"
