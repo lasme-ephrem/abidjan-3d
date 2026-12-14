@@ -7,8 +7,8 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import {
   U, BASE_VE, GEO, BLD, MW, MH, SX, SZ,
-  mx, mz, invX, invZ, lonX, latY, xLon, yLat, Y, LL, vecToLatLon,
-  clamp, lerp, sstep, hash, dec, COL, nextFrame,
+  mx, mz, invX, invZ, lonX, latY, Y, vecToLatLon,
+  clamp, lerp, sstep, hash, dec, COL,
   SH, OVERLAY_MODES, GLSL_NOISE, Mesher, isCleared,
   GLOW_MATS, emissiveMat, registerGlowMat,
   bus, APP, getVE, setVE,
@@ -1520,7 +1520,7 @@ export async function createWorld(canvas, onProgress = async () => {}) {
 
   const { roadMats, minor } = buildRoads();
 
-  // Métadonnées graphe routier pour @sim-eng (itinéraire A* & trafic)
+  // Métadonnées du graphe routier pour la simulation (itinéraire A* & trafic)
   const roadGraph = {
     paths,
     bridgePaths,
@@ -2423,7 +2423,7 @@ export async function createWorld(canvas, onProgress = async () => {}) {
     emissiveMat,
     registerGlowMat,
 
-    // Masques, données spatiales & graphes pour @landmarks-eng, @sim-eng, @ui-modules
+    // Masques, données spatiales & graphes partagés avec les moteurs secondaires et l'UI
     sharpMask: mask.sharp,
     waterCanvas: mask.waterCanvas,
     isWater,

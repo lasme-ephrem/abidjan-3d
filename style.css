@@ -1779,7 +1779,7 @@ body.drone-mode #toast-root.abj-toast-stack { bottom: 152px; }
   color: #051c1d;
 }
 
-/* ---------- @ui-modules Mount Anchors ---------- */
+/* ---------- Ancres des modules interactifs ---------- */
 #minimap-wrap {
   position: fixed;
   left: 16px;

@@ -1,14 +1,14 @@
 // Abidjan 3D — Édition Ultime · Orchestrateur principal (chargement progressif, boucle 60 FPS & câblage modulaire)
 import * as THREE from 'three';
 import {
-  APP, bus, SH, LL, U, BASE_VE,
+  APP, bus, LL, U, BASE_VE,
   setVE, getVE, vecToLatLon, geoDistanceM, clamp, nextFrame,
 } from './core/config.js';
 import {
   CATS, PLACES, COMMUNES_DATA, METRO_STATIONS, FERRY_LINES,
   TOURS, ERAS, QUIZ_QUESTIONS, CITY_STATS,
 } from './data/places.js';
-import { createWorld, WEATHER_PRESETS } from './engine/world.js';
+import { createWorld } from './engine/world.js';
 import { buildLandmarksSystem } from './engine/landmarks.js';
 import { createSimulation } from './engine/simulation.js';
 import { createCameraController } from './engine/camera.js';
@@ -279,7 +279,7 @@ async function boot() {
     };
     APP.actions = actions;
 
-    // 7. Initialisation UI Core & Modules Interactifs (@ui-modules)
+    // 7. Initialisation UI Core & Modules Interactifs
     await setProgress(0.94, 'Assemblage de l\'interface Atlas Spatial & modules interactifs…');
     const ui = createUI(APP);
     APP.ui = ui;
@@ -464,7 +464,7 @@ async function boot() {
       step();
     }
 
-    // 11. Exposer un handle propre pour le débogage et l'audit QA live (@verifier)
+    // 11. Exposer un handle propre pour l'inspection et le diagnostic runtime
     window.ABJ = {
       APP,
       world,

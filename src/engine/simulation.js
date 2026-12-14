@@ -1,8 +1,8 @@
 // Abidjan 3D — Édition Ultime · Moteur de Simulation, Mobilité, Itinéraire A* 3D & Mesure
 import * as THREE from 'three';
 import {
-  U, MW, MH, SX, SZ,
-  getGEO, mx, mz, invX, invZ, lonX, latY, xLon, yLat, Y, LL, vecToLatLon, geoDistanceM,
+  U,
+  getGEO, mx, mz, invX, invZ, lonX, latY, Y, LL, vecToLatLon, geoDistanceM,
   clamp, lerp, hash, dec, COL,
   SH, emissiveMat, bus, APP,
 } from '../core/config.js';

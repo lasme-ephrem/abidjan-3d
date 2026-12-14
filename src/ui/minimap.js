@@ -1,7 +1,7 @@
 // Abidjan 3D — Édition Ultime : Minimap Radar Tactique 2D interactive (données OSM réelles)
 import * as THREE from 'three';
 import {
-  getGEO, MW, MH, U, mx, mz, invX, invZ, lonX, latY, xLon, yLat,
+  getGEO, MW, MH, invX, invZ, lonX, latY, xLon, yLat,
   LL, vecToLatLon, dec, clamp, bus, APP,
 } from '../core/config.js';
 

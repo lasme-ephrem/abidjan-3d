@@ -1,0 +1,25 @@
+# OS & Finder / Explorer
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+npm-debug.log*
+
+# Local environments / dependencies (no build step required)
+node_modules/
+.env
+.env.local
+__pycache__/
+*.pyc

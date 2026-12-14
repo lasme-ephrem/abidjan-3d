@@ -2,7 +2,7 @@
 rem Abidjan 3D - Edition Ultime : demarre le serveur local, attend qu'il reponde, puis ouvre le navigateur.
 setlocal
 cd /d "%~dp0"
-set "PORT=8053"
+set "PORT=8052"
 set "URL=http://localhost:%PORT%/"
 set "TEST=powershell -NoProfile -ExecutionPolicy Bypass -Command"
 
